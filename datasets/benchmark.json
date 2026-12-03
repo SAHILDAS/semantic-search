@@ -1,0 +1,43 @@
+{
+  "version": "synthetic-1",
+  "documents": [
+    {"id":"DOC01","text":"Docker containers distribute a program together with its runtime and dependencies. A Dockerfile describes how to build an image and an image is the immutable template for a container."},
+    {"id":"DOC02","text":"A Docker volume preserves data when a container is removed. Mount the volume into the database data directory to keep records across container replacement."},
+    {"id":"DOC03","text":"PostgreSQL transactions group multiple statements into one atomic operation. ROLLBACK cancels the transaction and COMMIT makes its writes durable."},
+    {"id":"DOC04","text":"A PostgreSQL B-tree index supports equality and range predicates. An index can reduce the work required for lookups but increases write amplification."},
+    {"id":"DOC05","text":"Use Python generators to produce a stream of values lazily with yield. Only the next requested item needs to be produced, which helps process input without loading it all into memory."},
+    {"id":"DOC06","text":"In Python, a dictionary maps unique hashable keys to values. Use items() to iterate over associated keys and values."},
+    {"id":"DOC07","text":"Support code AX-417 means the cartridge latch is open on printer model Finch. Remove the cartridge, reseat it, and close the latch firmly."},
+    {"id":"DOC08","text":"Support code AX-471 means the Finch printer cannot detect paper in its input tray. Load paper and adjust the guide."},
+    {"id":"DOC09","text":"For a lost password, use the account recovery link to request a one-time reset code. Contact support if the recovery email address is inaccessible."},
+    {"id":"DOC10","text":"An embedding maps a sentence into a dense numeric vector. Cosine similarity measures alignment in direction, and semantically related sentences often have similar representations."},
+    {"id":"DOC11","text":"BM25 ranks passages by lexical evidence, favoring rare query terms and using saturation and length normalization to temper raw term frequency."},
+    {"id":"DOC12","text":"Reciprocal rank fusion combines multiple ranked lists by summing inverse rank contributions. A result appearing high in both lexical and dense retrieval often rises in the fused list."},
+    {"id":"DOC13","text":"When unit vectors are L2 normalized, inner product equals cosine similarity. An exact nearest-neighbor search can compute the dot product against every stored unit vector."},
+    {"id":"DOC14","text":"Node.js uses an event loop to manage asynchronous I/O. CPU-heavy JavaScript can block the loop, and worker threads can isolate computation."},
+    {"id":"DOC15","text":"A text scanner needs optical character recognition to convert images of pages into machine-readable text. A PDF with a text layer can be read directly."},
+    {"id":"DOC16","text":"Search relevance benchmarks pair queries with judged results. Precision counts relevant hits in retrieved slots and recall measures the fraction of known relevant sources that were found."}
+  ],
+  "queries": [
+    {"id":"Q01","query":"How do I package software with all the libraries it needs?","judgments":{"DOC01":2}},
+    {"id":"Q02","query":"Docker volume persistence","judgments":{"DOC02":2}},
+    {"id":"Q03","query":"undo my database writes before saving","judgments":{"DOC03":2}},
+    {"id":"Q04","query":"PostgreSQL range lookup index","judgments":{"DOC04":2}},
+    {"id":"Q05","query":"iterate over a huge file without holding all records in RAM","judgments":{"DOC05":2}},
+    {"id":"Q06","query":"Python dictionary keys and values","judgments":{"DOC06":2}},
+    {"id":"Q07","query":"AX-417","judgments":{"DOC07":2}},
+    {"id":"Q08","query":"AX-471","judgments":{"DOC08":2}},
+    {"id":"Q09","query":"I forgot my login credentials","judgments":{"DOC09":2}},
+    {"id":"Q10","query":"how to represent sentence meaning numerically","judgments":{"DOC10":2}},
+    {"id":"Q11","query":"lexical term saturation and normalization","judgments":{"DOC11":2}},
+    {"id":"Q12","query":"merge results from different retrieval systems","judgments":{"DOC12":2}},
+    {"id":"Q13","query":"cosine similarity for unit vectors","judgments":{"DOC13":2,"DOC10":1}},
+    {"id":"Q14","query":"Node worker threads","judgments":{"DOC14":2}},
+    {"id":"Q15","query":"read scanned image pages","judgments":{"DOC15":2}},
+    {"id":"Q16","query":"how many known relevant sources did search find","judgments":{"DOC16":2}},
+    {"id":"Q17","query":"Finch printer troubleshooting","judgments":{"DOC07":2,"DOC08":2}},
+    {"id":"Q18","query":"Docker image and volume","judgments":{"DOC01":2,"DOC02":2}},
+    {"id":"Q19","query":"ocean tides at the lunar equator","judgments":{}},
+    {"id":"Q20","query":"sourdough starter feeding schedule","judgments":{}}
+  ]
+}
